@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "K-Means vs IDEC: Clustering Indonesian Regional Socio-Economic Indicators (2021)"
+authors:
+  - family-names: "Nusa"
+    given-names: "Pangeran"
+  - family-names: "Al Ghifari"
+    given-names: "Rahmat"
+  - family-names: "Hardiansyah"
+    given-names: "Ghivari"
+  - family-names: "Syahputra"
+    given-names: "Abdi Wira"
+license: MIT
+repository-code: "https://github.com/NusaPangeran/KMeansVsIDEC_Sosio_Eknomoni_Indonesia_2021"
