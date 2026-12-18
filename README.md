@@ -1,6 +1,6 @@
 # K-Means vs IDEC: Clustering Indonesian Regional Socio-Economic Indicators (2021)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25373485.svg)](https://doi.org/10.5281/zenodo.25373485)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25375607.svg)](https://doi.org/10.5281/zenodo.25375607)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NusaPangeran/KMeansVsIDEC_Sosio_Eknomoni_Indonesia_2021/blob/main/KMeansVsIDEC_Sosio_Eknomoni_Indonesia_2021.ipynb)
 
 Code for the paper **"Comparing K-Means and Improved Deep Embedded Clustering on Indonesian Regional Socio-Economic Indicators"** (International Journal of Artificial Intelligence and Digital Transformation, 2026).
@@ -37,7 +37,7 @@ jupyter notebook KMeansVsIDEC_Sosio_Eknomoni_Indonesia_2021.ipynb
 
 ## Citation
 If you use this code, please cite the archived version:
-https://doi.org/10.5281/zenodo.25373485
+https://doi.org/10.5281/zenodo.25375607
 
 ## License
 MIT License. See [LICENSE](LICENSE).
